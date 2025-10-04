@@ -1,0 +1,315 @@
+@font-face {
+  font-family: dot;
+  src: url(./Ndot-55-DoenNkNm.ttf);
+}
+
+@font-face {
+  font-family: sansation_regular;
+  src: url(./Sansation_Regular.ttf);
+}
+
+@font-face {
+  font-family: ng;
+  src: url(./korataki-rg-3cf0d889-B6eTgmP5.ttf);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  font-family: sansation_regular, Arial, sans-serif;
+  height: 100%;
+  width: 100%;
+  background: #000;
+  color: white;
+}
+
+/* ---------- NAVBAR ---------- */
+nav {
+  padding: 20px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ---------- LOGO ---------- */
+.logo {
+  position: relative;
+  display: inline-block;
+  font-family: dot;
+}
+
+.logo img {
+  width: 280px;
+}
+
+.logo p {
+  position: absolute;
+  font-size: 50px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* ---------- SEARCH BOX ---------- */
+.searchBox {
+  position: relative;
+  display: inline-block;
+}
+
+.searchBox img {
+  width: 400px;
+  height: auto;
+  display: block;
+}
+
+.searchBox input {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 70%;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 20px;
+  outline: none;
+  background: transparent;
+  color: white;
+  font-size: 16px;
+}
+
+/* ---------- NAV LINKS ---------- */
+.items {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  align-items: center;
+}
+
+.navLink {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: fit-content;
+  font-family: sansation_regular;
+}
+
+.navLink img {
+  width: 200px;
+}
+
+.navLink p {
+  position: absolute;
+  font-size: 25px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+/* 
+.lines {
+  display: flex;
+  gap: 0;
+  width: 100%;
+  height: 10vh;
+  background: red;
+  position: relative;
+}
+
+.line1 {
+  height: 4px;
+  width: 40%;
+  background: white;
+  align-self: flex-end;
+}
+
+.line2 {
+    align-self: flex-start;
+  height: 4px;
+  width: 8%;
+  background: white;
+  transform: rotate(-45deg);
+  align-self: flex-end;
+  margin-top: -15%;
+}
+
+.line3 {
+  height: 4px;
+  width: 54%;
+  background: white;
+  align-self: flex-start;
+} */
+
+/* 
+.lines {
+  display: flex;
+  align-items: center;
+  position: relative;
+  width: 100%;
+  height: 20vh;
+}
+*/
+
+.line11 {
+  position: relative;
+  top: 40.1vw;
+  left: 0vw;
+  height: 2px;
+  width: 44vw;
+  background-color: white;
+}
+
+.line12 {
+  position: relative;
+  top: 38.59vw;
+  left: 43.48vw;
+  height: 2px;
+  width: 5vw;
+  background-color: white;
+  transform: rotate(144.8deg);
+}
+
+.line13 {
+  position: relative;
+  top: 37vw;
+  left: 48vw;
+  height: 2px;
+  width: 70vw;
+  background-color: white;
+}
+
+.line1 {
+  position: relative;
+  top: 2.6vw;
+  left: 15vw;
+  height: 2px;
+  width: 10vw;
+  transform: rotate(224.8deg);
+  background-color: white;
+}
+
+.line2 {
+  position: relative;
+  top: 6vw;
+  left: 23.5vw;
+  height: 2px;
+  width: 16vw;
+  background-color: white;
+}
+
+.line3 {
+  position: relative;
+  top: 8vw;
+  left: 38.9vw;
+  height: 2px;
+  width: 8vw;
+  transform: rotate(211.8deg);
+  background-color: white;
+}
+
+.line4 {
+  position: relative;
+  top: 10vw;
+  left: 46.3vw;
+  height: 2px;
+  width: 54vw;
+  background-color: white;
+}
+
+.line5 {
+  position: relative;
+  top: 9.8vw;
+  left: 33vw;
+  height: 2px;
+  width: 15vw;
+  transform: rotate(212.8deg);
+  background-color: white;
+}
+
+.line6 {
+  position: relative;
+  top: 13.8vw;
+  left: 46.8vw;
+  height: 2px;
+  width: 12vw;
+  background-color: white;
+}
+
+.line7 {
+  position: relative;
+  top: 15.2vw;
+  left: 58.1vw;
+  height: 2px;
+  width: 4vw;
+  transform: rotate(229.8deg);
+  background-color: white;
+}
+
+.line8 {
+  position: relative;
+  top: 16.6vw;
+  left: 61.4vw;
+  height: 2px;
+  width: 18vw;
+  background-color: white;
+}
+
+.line9 {
+  position: relative;
+  top: 14.4vw;
+  left: 78vw;
+  height: 2px;
+  width: 5vw;
+  transform: rotate(300.8deg);
+  background-color: white;
+}
+
+.line10 {
+  position: relative;
+  top: 12.2vw;
+  left: 81.8vw;
+  height: 2px;
+  width: 19vw;
+  background-color: white;
+}
+
+#one,
+#two {
+  transform: rotate(335.8deg);
+  position: relative;
+  width: 30vh;
+  height: auto;
+}
+
+#one {
+  left: 62%;
+  top: 10%;
+}
+
+#two {
+  top: 16%;
+  left: 52%;
+}
+
+.info {
+  position: absolute;
+  font-size: 5vh;
+  text-align: center;
+  top: 50%;
+  left: 5%;
+  font-family: ng;
+  color: rgb(151, 151, 151);
+}
+
+.proccessorDetail {
+  position: absolute;
+  font-size: 3vh;
+  text-align: center;
+  top: 82%;
+  left: 10%;
+  font-family: dot;
+}
