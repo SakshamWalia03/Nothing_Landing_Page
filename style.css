@@ -26,6 +26,7 @@ body {
   width: 100%;
   background: #000;
   color: white;
+  overflow-x: hidden;
 }
 
 /* ---------- NAVBAR ---------- */
@@ -34,6 +35,7 @@ nav {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
 }
 
 /* ---------- LOGO ---------- */
@@ -45,6 +47,7 @@ nav {
 
 .logo img {
   width: 280px;
+  max-width: 80vw;
 }
 
 .logo p {
@@ -65,6 +68,7 @@ nav {
   width: 400px;
   height: auto;
   display: block;
+  max-width: 80vw;
 }
 
 .searchBox input {
@@ -88,6 +92,7 @@ nav {
   justify-content: space-between;
   gap: 30px;
   align-items: center;
+  flex-wrap: wrap;
 }
 
 .navLink {
@@ -101,6 +106,7 @@ nav {
 
 .navLink img {
   width: 200px;
+  max-width: 40vw;
 }
 
 .navLink p {
@@ -110,50 +116,8 @@ nav {
   left: 50%;
   transform: translate(-50%, -50%);
 }
-/* 
-.lines {
-  display: flex;
-  gap: 0;
-  width: 100%;
-  height: 10vh;
-  background: red;
-  position: relative;
-}
 
-.line1 {
-  height: 4px;
-  width: 40%;
-  background: white;
-  align-self: flex-end;
-}
-
-.line2 {
-    align-self: flex-start;
-  height: 4px;
-  width: 8%;
-  background: white;
-  transform: rotate(-45deg);
-  align-self: flex-end;
-  margin-top: -15%;
-}
-
-.line3 {
-  height: 4px;
-  width: 54%;
-  background: white;
-  align-self: flex-start;
-} */
-
-/* 
-.lines {
-  display: flex;
-  align-items: center;
-  position: relative;
-  width: 100%;
-  height: 20vh;
-}
-*/
-
+/* ---------- LINES ---------- */
 .line11 {
   position: relative;
   top: 40.1vw;
@@ -277,6 +241,7 @@ nav {
   background-color: white;
 }
 
+/* ---------- PHONE IMAGES ---------- */
 #one,
 #two {
   transform: rotate(335.8deg);
@@ -287,29 +252,95 @@ nav {
 
 #one {
   left: 62%;
-  top: 10%;
+  top: -3%;
 }
 
 #two {
-  top: 16%;
+  top: 0%;
   left: 52%;
 }
 
+/* ---------- TEXT ---------- */
 .info {
-  position: absolute;
+  position: relative;
   font-size: 5vh;
+  width: fit-content;
   text-align: center;
-  top: 50%;
-  left: 5%;
+  top: 20vw;
+  left: 4vw;
   font-family: ng;
   color: rgb(151, 151, 151);
 }
 
 .proccessorDetail {
-  position: absolute;
-  font-size: 3vh;
+  position: relative;
+  font-size: 2vw;
   text-align: center;
-  top: 82%;
-  left: 10%;
+  width: fit-content;
+  top: 30vw;
+  left: 5vw;
   font-family: dot;
+}
+
+@media (width<=1024px) {
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .searchBox,
+  .items {
+    display: none;
+  }
+  .line1,
+  .line2,
+  .line3,
+  .line4,
+  .line5,
+  .line6,
+  .line7,
+  .line8,
+  .line9,
+  .line10,
+  .line11,
+  .line12,
+  .line13 {
+    display: none;
+  }
+
+  .info {
+    font-size: 5vw;
+  }
+
+  .phone{
+    position: relative;
+  }
+
+  .proccessorDetail{
+    font-size: 3vw;
+  }
+
+  #one,
+  #two {
+    position: relative;
+    width: 40vw;
+  }
+
+  #one{
+    top: 44%;
+    left: 15%;
+  }
+
+  #two{
+    top: 44%;
+    left: -7%;
+  }
+
+  .phone {
+    margin-top: 8vw;
+    gap: 4vw;
+    flex-direction: column; 
+  }
+
+
 }
